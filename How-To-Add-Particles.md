@@ -24,7 +24,7 @@ dependencies{
 }
 ```
 
-Forge 1.20.1:
+Forge 1.20.1 using ForgeGradle:
 ```groovy
 repositories {
     maven {
@@ -32,8 +32,8 @@ repositories {
     }
 }
 dependencies{
-	modImplementation "maven.modrinth:aaa-particles:1.20.1-1.4.8-forge"
-	modImplementation "maven.modrinth:architectury-api:9.2.14+forge"
+	implementation fg.deobf("maven.modrinth:aaa-particles:1.20.1-1.4.8-forge")
+	implementation fg.deobf("maven.modrinth:architectury-api:9.2.14+forge")
 }
 ```
 
