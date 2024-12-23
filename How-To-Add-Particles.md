@@ -28,9 +28,6 @@ Then Load The Gradlew Changes and that's how you implement it
 2. Now we add in a new Resource into our mods assets file called `effeks` like below and extract the contents of ExampleParticle.zip in there.
 ![image_2024-03-14_163352207](https://github.com/ChloePrime/AAAParticles/assets/90759492/845ce169-4fa2-48a9-847a-7ae65ec768c2)
 
-3. Now we go and create a `ClientModInitializer`, and Registering a `ReloadListenerRegistry`, making sure the Identifier looks somewhat like this, but passing in your own `ModID` (First Value)
-![image_2024-03-14_164125498](https://github.com/ChloePrime/AAAParticles/assets/90759492/c3ffdbe0-5173-40ee-a132-603ec2e17c95)
-
 ## That's how you add in the particles and such, but spawning them in isn't like adding in Vanilla particles, to add them I'll make an Example Spawn Item, that spawn the particle on top of any given block
 
 1. We're going to add new static final `ParticleEmitterInfo` called HERALD, making sure we pass in a new Identifier with the `ModID` and the particles `path` (herald), then using `AAALevel` on the `useOnBlock` method, we add a new particle to the world, not forcing it and calling for HERALD.clone(),
