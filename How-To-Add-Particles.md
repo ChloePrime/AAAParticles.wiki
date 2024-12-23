@@ -7,21 +7,36 @@ https://github.com/ChloePrime/AAAParticles/assets/90759492/7874fe0b-906b-4e9b-91
 Get the Modified Particle Here: [ExampleParticle.zip](https://github.com/ChloePrime/AAAParticles/files/14604732/ExampleParticle.zip)
 
 
-## Going to the Guide now (Fabric 1.20.1 Specifically):
+## Going to the Guide now:
 
 1. We'll be going into build.gradle attaching `AAA Particle` and `Architecture API` as dependencies and while using the Modrinth Maven repository (You can also use the Curseforge Maven)
 
-```
+Fabric 1.20.1:
+```groovy
 repositories {
     maven {
         url = "https://api.modrinth.com/maven"
     }
 }
 dependencies{
-	modImplementation "maven.modrinth:aaa-particles:mIOu49Wn"
+	modImplementation "maven.modrinth:aaa-particles:1.20.1-1.4.8-fabric"
 	modImplementation "maven.modrinth:architectury-api:9.2.14+fabric"
 }
 ```
+
+Forge 1.20.1:
+```groovy
+repositories {
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+}
+dependencies{
+	modImplementation "maven.modrinth:aaa-particles:1.20.1-1.4.8-forge"
+	modImplementation "maven.modrinth:architectury-api:9.2.14+forge"
+}
+```
+
 
 Then Load The Gradlew Changes and that's how you implement it
 
