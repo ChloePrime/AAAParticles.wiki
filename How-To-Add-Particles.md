@@ -19,7 +19,7 @@ repositories {
     }
 }
 dependencies{
-	modImplementation "maven.modrinth:aaa-particles:1.20.1-1.4.8-fabric"
+	modImplementation "maven.modrinth:aaa-particles:1.20.1-1.4.10-fabric"
 	modImplementation "maven.modrinth:architectury-api:9.2.14+fabric"
 }
 ```
@@ -32,7 +32,7 @@ repositories {
     }
 }
 dependencies{
-	implementation fg.deobf("maven.modrinth:aaa-particles:1.20.1-1.4.8-forge")
+	implementation fg.deobf("maven.modrinth:aaa-particles:1.20.1-1.4.10-forge")
 	implementation fg.deobf("maven.modrinth:architectury-api:9.2.14+forge")
 }
 ```
