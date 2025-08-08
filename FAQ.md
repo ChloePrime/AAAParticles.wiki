@@ -8,4 +8,5 @@ A: I don't use MCreator so I can't give any support on it, but there is a [video
 Q: Particles not showing/spawning?<br>
 A: Ensure that
 - You're not using Fabulous graphics settings. Particles won't render under Fabulous due to technical reason.
-- Your asset file structure is correct. If you're unsure what is a correct file structure, see [AAA Particles: World](https://github.com/ChloePrime/AAA-Particles-World) as an working example.
+- Your asset file structure is correct. Search `EffekAssetLoader` in your log file for possible loading errors.<br>
+If you're unsure what is a correct file structure, see [AAA Particles: World](https://github.com/ChloePrime/AAA-Particles-World) as an working example.
