@@ -16,6 +16,24 @@ e.g. The metadata file for an effek named "example.efkefc" should be named to "e
 ```
 
 # Effek Finalization:
-- This allows you to send a trigger and delay the finalization of the emitter.
+- Configured in the metadata file.
+- This allows you to send a trigger and delay the system level finalization of the emitter.
 - Can be used to make effeks disappear more naturally, instead of a sudden disappear.
 - Available since version 2.1
+
+
+### Available Options:
+- `trigger`: The trigger ID to trigger when the effect were to be destoryed without this config.
+- `delay`: The delay between the visual finalization and the actual system level finalization, in ticks.
+
+
+### Example Configuration:
+```json
+{
+  "preload": false,
+  "finalization": {
+    "trigger": 3
+    "delay": 3
+  },
+}
+```
