@@ -19,6 +19,7 @@ e.g. The metadata file for an effek named "example.efkefc" should be named to "e
 - Configured in the metadata file.
 - This allows you to send a trigger and delay the system level finalization of the emitter.
 - Can be used to make effeks disappear more naturally, instead of a sudden disappear.
+- **Only applicable to** `ParticleEmitterInfo`s that has a bound entity.
 - Available since version 2.1
 
 
