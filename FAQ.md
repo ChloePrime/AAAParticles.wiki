@@ -1,4 +1,3 @@
-### FAQ
 **Q: Supported OS/Arches?**<br>
 A: X64 Windows, X64 Linux, MacOS(Both Intel and Apple Silicon)<br>
 
