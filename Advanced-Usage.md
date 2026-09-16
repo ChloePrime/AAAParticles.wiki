@@ -34,7 +34,7 @@ e.g. The metadata file for an effek named "example.efkefc" should be named to "e
   "preload": false,
   "finalization": {
     "trigger": 3
-    "delay": 3
+    "delay": 100
   },
 }
 ```
