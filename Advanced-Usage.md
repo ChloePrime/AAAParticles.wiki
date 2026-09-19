@@ -77,7 +77,7 @@ Currently (2.3.0-beta.1), quality levels are based on a score system that consid
 - If no matched target ids are found, the unrouted definition will be played.
 - If no matched params & triggers are found, nothing extra happens.
 
-### Per Level Options:
+### Per Level Options
 Can either be a resource location pointing to another effek, or have the following entries:
 - `target`: a resource location pointing to another effek.
 - `params`: Additional dynamic inputs sent to the routed effek.
