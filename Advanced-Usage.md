@@ -60,15 +60,15 @@ Currently (2.3.0-beta.1), quality levels are based on a score system that consid
 
 ##### Vanilla Particle Settings to Particle Scores
 
-- 'minimal' -> 0
-- 'decreased' -> 2
-- 'all' -> 3
+- `minimal` -> `0`
+- `decreased` -> `2`
+- `all` -> `3`
 
 ##### Vanilla Graphisc Settings to Particle Scores
 
-- 'fast' -> 0
-- 'fancy' -> 1
-- 'fabulous' -> 1
+- `fast` -> `0`
+- `fancy` -> `1`
+- `fabulous` -> `1`
 
 ### Route Algorithm
 
